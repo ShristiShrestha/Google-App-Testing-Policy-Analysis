@@ -5,7 +5,7 @@ An interactive, accessible dashboard for this project's supplementary data (`dat
 Reddit threads about Google Play's 20-tester / 14-day closed-testing requirement for new personal developer accounts (screened by 3 judges, comments coded into 5 themes) and a developer survey coded by 3 judges.
 
 **Local URL:** http://localhost:8604/ (fixed port, always reused)
-**Published URL (after setup):** `https://<github-user>.github.io/<repo-name>/` (see [DEPLOY.md](DEPLOY.md))
+**Published URL:** https://shristishrestha.github.io/Google-App-Testing-Policy-Analysis/ (see [DEPLOY.md](DEPLOY.md))
 
 ## Sections
 
